@@ -6,7 +6,7 @@ Portfolio-Website von Peter Wallutis unter <https://peter.wallutis.com>. Reines 
 
 | Pfad | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: Kopf, Album-Kacheln, Über mich |
+| `index.html` | Startseite: Hero mit Kopf und Album-Kacheln, darunter Über mich |
 | `datenschutz/index.html` | Datenschutzerklärung |
 | `css/style.css` | gesamtes Styling |
 | `fonts/` | Montserrat und IBM Plex Mono, selbst gehostet, mit Lizenzen (OFL) |
@@ -22,6 +22,8 @@ Lokal ansehen: `index.html` im Browser öffnen.
 2. In `index.html` den auskommentierten Vorlage-Block über den Alben kopieren und darunter einfügen.
 3. Link zum CaptureBook-Album, Bildnamen, alt-Text, laufende Nummer, Fotoanzahl und Titel anpassen.
 4. Die Zahl in der Leiste „Alben“ erhöhen.
+
+Auf Desktop und Tablet im Querformat füllen Kopf und Album-Kacheln genau den Bildschirm (Hero), die Kacheln stehen dort nebeneinander. Das trägt bis zu drei Alben. Ab dem vierten Album gehören die weiteren in einen eigenen Abschnitt unter dem Hero, damit die Kacheln oben nicht zu schmal werden.
 
 ## Platzhalter
 

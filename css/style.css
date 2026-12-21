@@ -143,6 +143,37 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
     padding-top: clamp(4rem, 12vh, 8rem);
   }
   .alben { grid-template-columns: 1fr 1fr; }
-  .album:nth-child(odd) { border-right: var(--linie); }
+  .album:not(:last-child) { border-right: var(--linie); }
   .ueber { grid-template-columns: 1fr 1fr; }
+}
+
+/* Hero: Kopf und Alben füllen genau den Bildschirm.
+   Nur im Querformat ab Tabletbreite; Handy und Hochformat scrollen normal.
+   Für bis zu drei Alben gedacht, weitere gehören unter den Hero. */
+@media (min-width: 768px) and (orientation: landscape) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100svh;
+    min-height: 34rem;
+  }
+  .alben {
+    flex: 1;
+    min-height: 0;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+  }
+  .album {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .album img {
+    flex: 1;
+    min-height: 0;
+    height: 100%;
+    aspect-ratio: auto;
+  }
 }
