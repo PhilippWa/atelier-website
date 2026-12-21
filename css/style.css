@@ -116,6 +116,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
   margin: 0.5rem 0 1rem;
 }
 .ueber p { max-width: 32rem; margin: 0; line-height: 1.65; }
+.ueber .kontakt { margin-top: 1.25rem; display: flex; gap: 0.75rem; align-items: baseline; }
 
 /* Fuß */
 .fuss {
